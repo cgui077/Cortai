@@ -71,6 +71,14 @@ export default function LoginPage() {
               placeholder="Escreva sua senha"
             />
           </div>
+          <div className="text-center">
+            <Link
+              href="/pt/admin/forgot-password"
+              className="text-sm text-blue-600 hover:underline"
+            >
+              Esqueceu a senha?
+            </Link>
+          </div>
           <Button
             type="submit"
             variant="primary"
